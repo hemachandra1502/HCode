@@ -1,0 +1,906 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Access 1st PUC Computer Science chapter-wise notes, Python lab manual, question bank and model question papers on HCode.">
+    <meta name="theme-color" content="#101d36">
+
+    <title>1st PUC Computer Science | HCode</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="container nav-wrap">
+
+        <a href="index.html" class="brand" aria-label="HCode Home">
+            <span class="brand-symbol">
+                <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HC logo">
+                    <defs>
+                        <linearGradient id="hcGradientPuc" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#2868E8"/>
+                            <stop offset="100%" stop-color="#48C2E9"/>
+                        </linearGradient>
+                    </defs>
+                    <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#hcGradientPuc)"/>
+                    <path d="M16 19 V45 M16 32 H30 M30 19 V45"
+                          fill="none" stroke="#FFFFFF" stroke-width="5"
+                          stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M49 22 C45 18 37 18 34 24 C31 30 31 35 34 41 C37 47 45 46 49 42"
+                          fill="none" stroke="#FFFFFF" stroke-width="5"
+                          stroke-linecap="round"/>
+                </svg>
+            </span>
+            <span class="brand-name">
+                <span class="brand-highlight">HC</span>ode
+                <small>COMPUTER SCIENCE LEARNING</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                type="button" aria-label="Open navigation"
+                aria-expanded="false" aria-controls="mainNav">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="#chapters">Chapters</a>
+            <a href="#lab-materials">Lab Materials</a>
+            <a href="#question-papers">Question Papers</a>
+            <a href="#chapters" class="nav-cta">Study Notes <span>→</span></a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+    <!-- PAGE INTRODUCTION -->
+    <section class="inner-hero">
+        <div class="container inner-hero-layout">
+
+            <div class="inner-hero-copy">
+                <a href="index.html" class="back-link">← Back to HCode Home</a>
+
+                <span class="eyebrow">
+                    <span class="status-dot"></span>
+                    STUDY MATERIALS AVAILABLE
+                </span>
+
+                <h1>
+                    1st PUC
+                    <span class="gradient-text">Computer Science.</span>
+                </h1>
+
+                <p>
+                    Your study resources, organised in one place.
+                    Browse chapter-wise notes, access practical materials
+                    and prepare for examinations with question papers.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#chapters" class="btn btn-primary">
+                        Explore Chapters <span>↓</span>
+                    </a>
+                    <a href="#question-papers" class="btn btn-secondary">
+                        Model Papers
+                    </a>
+                </div>
+            </div>
+
+            <div class="inner-hero-art">
+                <div class="dashboard-art-card">
+                    <div class="art-card-top">
+                        <span>HCODE / STUDY RESOURCES</span>
+                        <span class="art-live"><i></i> AVAILABLE</span>
+                    </div>
+
+                    <div class="art-big-number">
+                        11 <span>Chapters</span>
+                    </div>
+
+                    <div class="art-progress-track">
+                        <span></span>
+                    </div>
+
+                    <div class="art-card-bottom">
+                        <span>NOTES</span>
+                        <span>LAB MATERIALS</span>
+                        <span>QUESTION PAPERS</span>
+                    </div>
+
+                    <div class="art-decoration">HC</div>
+                </div>
+
+                <div class="art-floating art-floating-one">PDF Notes</div>
+                <div class="art-floating art-floating-two">Learn. Practise. Excel.</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- RESOURCE OVERVIEW -->
+    <section class="dashboard-section">
+        <div class="container">
+
+            <div class="dashboard-heading">
+                <div>
+                    <span class="eyebrow">YOUR RESOURCE CENTRE</span>
+                    <h2>Study materials at a <span class="gradient-text">glance.</span></h2>
+                    <p>Select a resource category to find the material you need.</p>
+                </div>
+            </div>
+
+            <div class="summary-grid">
+
+                <a href="#chapters" class="summary-card">
+                    <span class="summary-icon blue-icon">N</span>
+                    <span>
+                        <strong>Chapter Notes</strong>
+                        <small>11 chapter sections</small>
+                    </span>
+                    <span class="summary-arrow">→</span>
+                </a>
+
+                <a href="#lab-materials" class="summary-card">
+                    <span class="summary-icon cyan-icon">L</span>
+                    <span>
+                        <strong>Lab Materials</strong>
+                        <small>Python programming</small>
+                    </span>
+                    <span class="summary-arrow">→</span>
+                </a>
+
+                <a href="#question-papers" class="summary-card">
+                    <span class="summary-icon purple-icon">Q</span>
+                    <span>
+                        <strong>Question Papers</strong>
+                        <small>Question bank and model papers</small>
+                    </span>
+                    <span class="summary-arrow">→</span>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CHAPTER NOTES -->
+    <section class="section-padding chapter-section" id="chapters">
+        <div class="container">
+
+            <div class="dashboard-heading">
+                <div>
+                    <span class="eyebrow">CHAPTER-WISE STUDY MATERIALS</span>
+                    <h2>Explore all <span class="gradient-text">11 chapters.</span></h2>
+                    <p>Choose a chapter to preview or download its notes.</p>
+                </div>
+            </div>
+
+            <div class="chapter-toolbar">
+                <label class="search-box" for="chapterSearch">
+                    <span>⌕</span>
+                    <input type="search" id="chapterSearch"
+                           placeholder="Search chapter by name or number..."
+                           autocomplete="off">
+                    <kbd>Ctrl K</kbd>
+                </label>
+
+                <span class="chapter-count" id="chapterCount">
+                    11 chapters
+                </span>
+            </div>
+
+            <div class="chapter-list">
+
+                <!-- CHAPTER 01 -->
+                <article class="chapter-card" data-search="chapter 01 computer system hardware software cpu memory input output">
+                    <button class="chapter-toggle" type="button"
+                            aria-expanded="false">
+                        <span class="chapter-index">01</span>
+                        <span class="chapter-title-wrap">
+                            <strong>Computer System</strong>
+                            <small>Introduction to computer systems and their components</small>
+                        </span>
+                        <span class="chapter-status">CHAPTER 01</span>
+                        <span class="chapter-chevron">⌄</span>
+                    </button>
+
+                    <div class="chapter-content" hidden>
+                        <p>
+                            Access the study notes for Computer System.
+                            Preview the PDF or download it for offline study.
+                        </p>
+                        <div class="chapter-meta">
+                            <span>Study Notes</span>
+                            <span>PDF Format</span>
+                        </div>
+                        <div class="pdf-actions">
+                            <button class="pdf-btn pdf-preview-btn" type="button"
+                                    data-pdf="materials/1st-puc/notes/chapter-01.pdf"
+                                    data-title="Chapter 01 - Computer System">
+                                <span>◉</span> Preview Notes
+                            </button>
+                            <a class="pdf-btn pdf-download-btn"
+                               href="materials/1st-puc/notes/chapter-01.pdf" download>
+                                <span>↓</span> Download PDF
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 02 -->
+                <article class="chapter-card" data-search="chapter 02 encoding schemes number system binary decimal octal hexadecimal ascii unicode">
+                    <button class="chapter-toggle" type="button"
+                            aria-expanded="false">
+                        <span class="chapter-index">02</span>
+                        <span class="chapter-title-wrap">
+                            <strong>Encoding Schemes and Number System</strong>
+                            <small>Number systems and character encoding schemes</small>
+                        </span>
+                        <span class="chapter-status">CHAPTER 02</span>
+                        <span class="chapter-chevron">⌄</span>
+                    </button>
+
+                    <div class="chapter-content" hidden>
+                        <p>
+                            Find notes covering number systems, conversions
+                            and encoding schemes.
+                        </p>
+                        <div class="chapter-meta">
+                            <span>Study Notes</span>
+                            <span>PDF Format</span>
+                        </div>
+                        <div class="pdf-actions">
+                            <button class="pdf-btn pdf-preview-btn" type="button"
+                                    data-pdf="materials/1st-puc/notes/chapter-02.pdf"
+                                    data-title="Chapter 02 - Encoding Schemes and Number System">
+                                <span>◉</span> Preview Notes
+                            </button>
+                            <a class="pdf-btn pdf-download-btn"
+                               href="materials/1st-puc/notes/chapter-02.pdf" download>
+                                <span>↓</span> Download PDF
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 03 -->
+                <article class="chapter-card" data-search="chapter 03 emerging trends artificial intelligence machine learning big data iot cloud blockchain robotics">
+                    <button class="chapter-toggle" type="button"
+                            aria-expanded="false">
+                        <span class="chapter-index">03</span>
+                        <span class="chapter-title-wrap">
+                            <strong>Emerging Trends</strong>
+                            <small>AI, machine learning, IoT, cloud computing and more</small>
+                        </span>
+                        <span class="chapter-status">CHAPTER 03</span>
+                        <span class="chapter-chevron">⌄</span>
+                    </button>
+
+                    <div class="chapter-content" hidden>
+                        <p>
+                            Explore notes on emerging technologies
+                            and their applications.
+                        </p>
+                        <div class="chapter-meta">
+                            <span>Study Notes</span>
+                            <span>PDF Format</span>
+                        </div>
+                        <div class="pdf-actions">
+                            <button class="pdf-btn pdf-preview-btn" type="button"
+                                    data-pdf="materials/1st-puc/notes/chapter-03.pdf"
+                                    data-title="Chapter 03 - Emerging Trends">
+                                <span>◉</span> Preview Notes
+                            </button>
+                            <a class="pdf-btn pdf-download-btn"
+                               href="materials/1st-puc/notes/chapter-03.pdf" download>
+                                <span>↓</span> Download PDF
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 04 -->
+                <article class="chapter-card" data-search="chapter 04 introduction problem solving algorithm flowchart pseudocode">
+                    <button class="chapter-toggle" type="button"
+                            aria-expanded="false">
+                        <span class="chapter-index">04</span>
+                        <span class="chapter-title-wrap">
+                            <strong>Introduction to Problem Solving</strong>
+                            <small>Problem-solving methods, algorithms and flowcharts</small>
+                        </span>
+                        <span class="chapter-status">CHAPTER 04</span>
+                        <span class="chapter-chevron">⌄</span>
+                    </button>
+
+                    <div class="chapter-content" hidden>
+                        <p>
+                            Access notes on problem-solving techniques,
+                            algorithms and flowcharts.
+                        </p>
+                        <div class="chapter-meta">
+                            <span>Study Notes</span>
+                            <span>PDF Format</span>
+                        </div>
+                        <div class="pdf-actions">
+                            <button class="pdf-btn pdf-preview-btn" type="button"
+                                    data-pdf="materials/1st-puc/notes/chapter-04.pdf"
+                                    data-title="Chapter 04 - Introduction to Problem Solving">
+                                <span>◉</span> Preview Notes
+                            </button>
+                            <a class="pdf-btn pdf-download-btn"
+                               href="materials/1st-puc/notes/chapter-04.pdf" download>
+                                <span>↓</span> Download PDF
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 05 -->
+                <article class="chapter-card" data-search="chapter 05 getting started python programming variables data types operators input output">
+                    <button class="chapter-toggle" type="button"
+                            aria-expanded="false">
+                        <span class="chapter-index">05</span>
+                        <span class="chapter-title-wrap">
+                            <strong>Getting Started with Python</strong>
+                            <small>Python basics, variables, data types and operators</small>
+                        </span>
+                        <span class="chapter-status">CHAPTER 05</span>
+                        <span class="chapter-chevron">⌄</span>
+                    </button>
+
+                    <div class="chapter-content" hidden>
+                        <p>
+                            Learn the fundamentals of Python programming
+                            with chapter-wise study notes.
+                        </p>
+                        <div class="chapter-meta">
+                            <span>Study Notes</span>
+                            <span>PDF Format</span>
+                        </div>
+                        <div class="pdf-actions">
+                            <button class="pdf-btn pdf-preview-btn" type="button"
+                                    data-pdf="materials/1st-puc/notes/chapter-05.pdf"
+                                    data-title="Chapter 05 - Getting Started with Python">
+                                <span>◉</span> Preview Notes
+                            </button>
+                            <a class="pdf-btn pdf-download-btn"
+                               href="materials/1st-puc/notes/chapter-05.pdf" download>
+                                <span>↓</span> Download PDF
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 06 -->
+                <article class="chapter-card" data-search="chapter 06 flow of control conditional statements loops if else for while">
+                    <button class="chapter-toggle" type="button"
+                            aria-expanded="false">
+                        <span class="chapter-index">06</span>
+                        <span class="chapter-title-wrap">
+                            <strong>Flow of Control</strong>
+                            <small>Decision-making statements and looping structures</small>
+                        </span>
+                        <span class="chapter-status">CHAPTER 06</span>
+                        <span class="chapter-chevron">⌄</span>
+                    </button>
+
+                    <div class="chapter-content" hidden>
+                        <p>
+                            Study notes on conditional statements,
+                            loops and control structures.
+                        </p>
+                        <div class="chapter-meta">
+                            <span>Study Notes</span>
+                            <span>PDF Format</span>
+                        </div>
+                        <div class="pdf-actions">
+                            <button class="pdf-btn pdf-preview-btn" type="button"
+                                    data-pdf="materials/1st-puc/notes/chapter-06.pdf"
+                                    data-title="Chapter 06 - Flow of Control">
+                                <span>◉</span> Preview Notes
+                            </button>
+                            <a class="pdf-btn pdf-download-btn"
+                               href="materials/1st-puc/notes/chapter-06.pdf" download>
+                                <span>↓</span> Download PDF
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 07 -->
+                <article class="chapter-card" data-search="chapter 07 functions python user defined built in arguments return values">
+                    <button class="chapter-toggle" type="button"
+                            aria-expanded="false">
+                        <span class="chapter-index">07</span>
+                        <span class="chapter-title-wrap">
+                            <strong>Functions</strong>
+                            <small>Built-in functions and user-defined functions</small>
+                        </span>
+                        <span class="chapter-status">CHAPTER 07</span>
+                        <span class="chapter-chevron">⌄</span>
+                    </button>
+
+                    <div class="chapter-content" hidden>
+                        <p>
+                            Access notes on function definitions,
+                            arguments and return values.
+                        </p>
+                        <div class="chapter-meta">
+                            <span>Study Notes</span>
+                            <span>PDF Format</span>
+                        </div>
+                        <div class="pdf-actions">
+                            <button class="pdf-btn pdf-preview-btn" type="button"
+                                    data-pdf="materials/1st-puc/notes/chapter-07.pdf"
+                                    data-title="Chapter 07 - Functions">
+                                <span>◉</span> Preview Notes
+                            </button>
+                            <a class="pdf-btn pdf-download-btn"
+                               href="materials/1st-puc/notes/chapter-07.pdf" download>
+                                <span>↓</span> Download PDF
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 08 -->
+                <article class="chapter-card" data-search="chapter 08 strings python characters slicing indexing string operations">
+                    <button class="chapter-toggle" type="button"
+                            aria-expanded="false">
+                        <span class="chapter-index">08</span>
+                        <span class="chapter-title-wrap">
+                            <strong>Strings</strong>
+                            <small>String operations, indexing and slicing</small>
+                        </span>
+                        <span class="chapter-status">CHAPTER 08</span>
+                        <span class="chapter-chevron">⌄</span>
+                    </button>
+
+                    <div class="chapter-content" hidden>
+                        <p>
+                            Find notes on string creation, operations,
+                            indexing and slicing in Python.
+                        </p>
+                        <div class="chapter-meta">
+                            <span>Study Notes</span>
+                            <span>PDF Format</span>
+                        </div>
+                        <div class="pdf-actions">
+                            <button class="pdf-btn pdf-preview-btn" type="button"
+                                    data-pdf="materials/1st-puc/notes/chapter-08.pdf"
+                                    data-title="Chapter 08 - Strings">
+                                <span>◉</span> Preview Notes
+                            </button>
+                            <a class="pdf-btn pdf-download-btn"
+                               href="materials/1st-puc/notes/chapter-08.pdf" download>
+                                <span>↓</span> Download PDF
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 09 -->
+                <article class="chapter-card" data-search="chapter 09 lists python list creation indexing slicing methods">
+                    <button class="chapter-toggle" type="button"
+                            aria-expanded="false">
+                        <span class="chapter-index">09</span>
+                        <span class="chapter-title-wrap">
+                            <strong>Lists</strong>
+                            <small>List creation, accessing elements and list methods</small>
+                        </span>
+                        <span class="chapter-status">CHAPTER 09</span>
+                        <span class="chapter-chevron">⌄</span>
+                    </button>
+
+                    <div class="chapter-content" hidden>
+                        <p>
+                            Study notes on list operations,
+                            accessing elements and list methods.
+                        </p>
+                        <div class="chapter-meta">
+                            <span>Study Notes</span>
+                            <span>PDF Format</span>
+                        </div>
+                        <div class="pdf-actions">
+                            <button class="pdf-btn pdf-preview-btn" type="button"
+                                    data-pdf="materials/1st-puc/notes/chapter-09.pdf"
+                                    data-title="Chapter 09 - Lists">
+                                <span>◉</span> Preview Notes
+                            </button>
+                            <a class="pdf-btn pdf-download-btn"
+                               href="materials/1st-puc/notes/chapter-09.pdf" download>
+                                <span>↓</span> Download PDF
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 10 -->
+                <article class="chapter-card" data-search="chapter 10 tuples dictionaries python key value pairs immutable tuple">
+                    <button class="chapter-toggle" type="button"
+                            aria-expanded="false">
+                        <span class="chapter-index">10</span>
+                        <span class="chapter-title-wrap">
+                            <strong>Tuples and Dictionaries</strong>
+                            <small>Tuple operations and dictionary data structures</small>
+                        </span>
+                        <span class="chapter-status">CHAPTER 10</span>
+                        <span class="chapter-chevron">⌄</span>
+                    </button>
+
+                    <div class="chapter-content" hidden>
+                        <p>
+                            Access notes on tuples, dictionaries,
+                            key-value pairs and related operations.
+                        </p>
+                        <div class="chapter-meta">
+                            <span>Study Notes</span>
+                            <span>PDF Format</span>
+                        </div>
+                        <div class="pdf-actions">
+                            <button class="pdf-btn pdf-preview-btn" type="button"
+                                    data-pdf="materials/1st-puc/notes/chapter-10.pdf"
+                                    data-title="Chapter 10 - Tuples and Dictionaries">
+                                <span>◉</span> Preview Notes
+                            </button>
+                            <a class="pdf-btn pdf-download-btn"
+                               href="materials/1st-puc/notes/chapter-10.pdf" download>
+                                <span>↓</span> Download PDF
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CHAPTER 11 -->
+                <article class="chapter-card" data-search="chapter 11 societal impacts cyber safety digital footprint cyber ethics intellectual property">
+                    <button class="chapter-toggle" type="button"
+                            aria-expanded="false">
+                        <span class="chapter-index">11</span>
+                        <span class="chapter-title-wrap">
+                            <strong>Societal Impacts</strong>
+                            <small>Technology, society, cyber safety and digital ethics</small>
+                        </span>
+                        <span class="chapter-status">CHAPTER 11</span>
+                        <span class="chapter-chevron">⌄</span>
+                    </button>
+
+                    <div class="chapter-content" hidden>
+                        <p>
+                            Explore notes on the impact of technology,
+                            cyber safety and responsible digital practices.
+                        </p>
+                        <div class="chapter-meta">
+                            <span>Study Notes</span>
+                            <span>PDF Format</span>
+                        </div>
+                        <div class="pdf-actions">
+                            <button class="pdf-btn pdf-preview-btn" type="button"
+                                    data-pdf="materials/1st-puc/notes/chapter-11.pdf"
+                                    data-title="Chapter 11 - Societal Impacts">
+                                <span>◉</span> Preview Notes
+                            </button>
+                            <a class="pdf-btn pdf-download-btn"
+                               href="materials/1st-puc/notes/chapter-11.pdf" download>
+                                <span>↓</span> Download PDF
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="no-results" id="noResults" hidden>
+                <span>⌕</span>
+                <strong>No chapters found</strong>
+                <p>Try searching with another chapter name or number.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- LAB MATERIALS -->
+    <section class="section-padding resource-section" id="lab-materials">
+        <div class="container">
+
+            <div class="dashboard-heading">
+                <div>
+                    <span class="eyebrow">PRACTICAL LEARNING</span>
+                    <h2>Computer Science <span class="gradient-text">Lab Materials.</span></h2>
+                    <p>Access programming practical materials and laboratory resources.</p>
+                </div>
+            </div>
+
+            <div class="resource-grid">
+
+                <article class="resource-card">
+                    <div class="resource-card-icon blue-icon">PY</div>
+                    <span class="resource-tag">LAB MANUAL</span>
+                    <h3>Python Programming Lab Manual</h3>
+                    <p>
+                        Refer to Python programs, sample outputs
+                        and practical exercises.
+                    </p>
+
+                    <div class="resource-actions">
+                        <button class="pdf-btn pdf-preview-btn" type="button"
+                                data-pdf="materials/1st-puc/lab-manual.pdf"
+                                data-title="Python Programming Lab Manual">
+                            Preview
+                        </button>
+
+                        <a class="pdf-btn pdf-download-btn"
+                           href="materials/1st-puc/lab-manual.pdf" download>
+                            Download ↓
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- QUESTION BANK AND MODEL PAPERS -->
+    <section class="section-padding question-section" id="question-papers">
+        <div class="container">
+
+            <div class="dashboard-heading">
+                <div>
+                    <span class="eyebrow">EXAMINATION PREPARATION</span>
+                    <h2>Question <span class="gradient-text">Papers.</span></h2>
+                    <p>Use these resources for revision and examination practice.</p>
+                </div>
+            </div>
+
+            <!-- QUESTION BANK -->
+            <div class="exam-resource-grid">
+                <article class="exam-resource-card">
+                    <div class="exam-resource-icon">Q</div>
+
+                    <div class="exam-resource-copy">
+                        <span class="resource-tag">QUESTION BANK</span>
+                        <h3>1st PUC Computer Science Question Bank</h3>
+                        <p>
+                            Chapter-wise questions for revision
+                            and examination preparation.
+                        </p>
+                    </div>
+
+                    <div class="resource-actions">
+                        <button class="pdf-btn pdf-preview-btn" type="button"
+                                data-pdf="materials/1st-puc/question-bank.pdf"
+                                data-title="1st PUC Computer Science - Question Bank">
+                            Preview
+                        </button>
+
+                        <a class="pdf-btn pdf-download-btn"
+                           href="materials/1st-puc/question-bank.pdf" download>
+                            Download ↓
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- MODEL QUESTION PAPERS -->
+            <div class="model-paper-heading">
+                <div>
+                    <span class="eyebrow">PRACTISE BEFORE THE EXAM</span>
+                    <h3>Model Question Papers</h3>
+                    <p>Choose a paper to preview or download.</p>
+                </div>
+
+                <span class="paper-total">3 PAPERS</span>
+            </div>
+
+            <div class="model-paper-grid">
+
+                <!-- MODEL PAPER 01 -->
+                <article class="model-paper-card">
+                    <div class="paper-card-top">
+                        <span class="paper-number">01</span>
+                        <span class="paper-type">MODEL PAPER</span>
+                    </div>
+
+                    <h4>Model Question Paper - 01</h4>
+                    <p>Department-level</p>
+
+                    <div class="paper-card-actions">
+                        <button class="pdf-btn pdf-preview-btn" type="button"
+                                data-pdf="materials/1st-puc/model-papers/model-paper-01.pdf"
+                                data-title="Model Question Paper - 01">
+                            Preview
+                        </button>
+
+                        <a class="pdf-btn pdf-download-btn"
+                           href="materials/1st-puc/model-papers/model-paper-01.pdf" download>
+                            Download ↓
+                        </a>
+                    </div>
+                </article>
+
+                <!-- MODEL PAPER 02 -->
+                <article class="model-paper-card">
+                    <div class="paper-card-top">
+                        <span class="paper-number">02</span>
+                        <span class="paper-type">MODEL PAPER</span>
+                    </div>
+
+                    <h4>Model Question Paper - 02</h4>
+                    <p>Department-level</p>
+
+                    <div class="paper-card-actions">
+                        <button class="pdf-btn pdf-preview-btn" type="button"
+                                data-pdf="materials/1st-puc/model-papers/model-paper-02.pdf"
+                                data-title="Model Question Paper - 02">
+                            Preview
+                        </button>
+
+                        <a class="pdf-btn pdf-download-btn"
+                           href="materials/1st-puc/model-papers/model-paper-02.pdf" download>
+                            Download ↓
+                        </a>
+                    </div>
+                </article>
+
+                <!-- MODEL PAPER 03 -->
+                <article class="model-paper-card">
+                    <div class="paper-card-top">
+                        <span class="paper-number">03</span>
+                        <span class="paper-type">MODEL PAPER</span>
+                    </div>
+
+                    <h4>Mid-Term Question Paper</h4>
+                    <p>College-level</p>
+
+                    <div class="paper-card-actions">
+                        <button class="pdf-btn pdf-preview-btn" type="button"
+                                data-pdf="materials/1st-puc/model-papers/model-paper-03.pdf"
+                                data-title="Model Question Paper - 03">
+                            Preview
+                        </button>
+
+                        <a class="pdf-btn pdf-download-btn"
+                           href="materials/1st-puc/model-papers/model-paper-03.pdf" download>
+                            Download ↓
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- RETURN TO HOME -->
+    <section class="final-cta">
+        <div class="container final-cta-inner">
+            <div>
+                <span class="eyebrow">HCODE COMPUTER SCIENCE LEARNING</span>
+                <h2>Learn. Practise. Excel.</h2>
+                <p>Keep exploring and make the most of your study resources.</p>
+            </div>
+
+            <a href="index.html" class="btn btn-light">
+                Back to Home <span>→</span>
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+
+        <div class="footer-main">
+            <a href="index.html" class="brand brand-footer" aria-label="HCode Home">
+                <span class="brand-symbol">
+                    <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HC logo">
+                        <defs>
+                            <linearGradient id="hcGradientPucFooter" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#2868E8"/>
+                                <stop offset="100%" stop-color="#48C2E9"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#hcGradientPucFooter)"/>
+                        <path d="M16 19 V45 M16 32 H30 M30 19 V45"
+                              fill="none" stroke="#FFFFFF" stroke-width="5"
+                              stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M49 22 C45 18 37 18 34 24 C31 30 31 35 34 41 C37 47 45 46 49 42"
+                              fill="none" stroke="#FFFFFF" stroke-width="5"
+                              stroke-linecap="round"/>
+                    </svg>
+                </span>
+                <span class="brand-name">
+                    <span class="brand-highlight">HC</span>ode
+                    <small>COMPUTER SCIENCE LEARNING</small>
+                </span>
+            </a>
+
+            <p>Learn. Practise. Excel.</p>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© <span id="currentYear"></span> HCode. All rights reserved.</span>
+            <a href="index.html">Home</a>
+        </div>
+
+    </div>
+</footer>
+
+<!-- PDF PREVIEW MODAL -->
+<div class="pdf-modal" id="pdfModal"
+     aria-hidden="true"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="pdfModalTitle">
+
+    <div class="pdf-modal-overlay" data-close-pdf></div>
+
+    <div class="pdf-modal-content">
+
+        <div class="pdf-modal-header">
+
+            <div class="pdf-modal-heading">
+                <div class="pdf-modal-icon">PDF</div>
+                <div>
+                    <h3 id="pdfModalTitle">Document Preview</h3>
+                    <p>HCode Learning Resources</p>
+                </div>
+            </div>
+
+            <div class="pdf-modal-controls">
+
+                <a href="#" id="pdfOpenNew"
+                   class="pdf-toolbar-btn"
+                   target="_blank" rel="noopener">
+                    <span>↗</span>
+                    <span class="toolbar-label">Open in New Tab</span>
+                </a>
+
+                <a href="#" id="pdfDownload"
+                   class="pdf-toolbar-btn pdf-toolbar-download"
+                   download>
+                    <span>↓</span>
+                    <span class="toolbar-label">Download</span>
+                </a>
+
+                <button type="button"
+                        class="pdf-close-btn"
+                        id="pdfClose"
+                        aria-label="Close PDF preview">
+                    ×
+                </button>
+
+            </div>
+        </div>
+
+        <div class="pdf-viewer-area">
+            <iframe id="pdfFrame"
+                    title="PDF document preview"
+                    src="about:blank"></iframe>
+        </div>
+
+        <div class="pdf-modal-footer">
+            <span>HCode • Computer Science Learning</span>
+            <span>Learn. Practise. Excel.</span>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

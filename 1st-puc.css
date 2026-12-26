@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>1st PUC Computer Science | HemaCode</title>
+
+    <meta name="description" content="1st PUC Computer Science notes, question bank and Python practical lab manual.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="1st-puc.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <a href="index.html" class="brand">
+            <div class="brand-logo">
+                HC<span>&lt;/&gt;</span>
+            </div>
+
+            <div class="brand-name">
+                <h2>HemaCode</h2>
+                <small>COMPUTER SCIENCE LEARNING</small>
+            </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="main-nav" id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="1st-puc.html" class="active">Study Materials</a>
+            <a href="index.html#about">About</a>
+        </nav>
+
+        <a href="#resources" class="nav-button">
+            Start Learning <span>→</span>
+        </a>
+
+    </header>
+
+
+    <!-- HERO / PAGE BANNER -->
+    <section class="page-hero">
+
+        <div class="hero-background-circle circle-one"></div>
+        <div class="hero-background-circle circle-two"></div>
+
+        <div class="hero-content">
+
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>1st PUC</span>
+            </div>
+
+            <span class="hero-label">
+                <span class="label-dot"></span>
+                PU COMPUTER SCIENCE
+            </span>
+
+            <h1>
+                1st PUC
+                <span>Computer Science</span>
+            </h1>
+
+            <p>
+                Everything you need to learn, practise and
+                prepare for your Computer Science examinations.
+            </p>
+
+            <a href="#resources" class="hero-button">
+                Explore Resources <span>↓</span>
+            </a>
+
+        </div>
+
+        <div class="hero-visual">
+
+            <div class="visual-card">
+
+                <div class="visual-card-top">
+                    <div class="visual-dots">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <span>Learning Hub</span>
+                </div>
+
+                <div class="visual-card-body">
+
+                    <div class="visual-icon">&lt;/&gt;</div>
+
+                    <h3>Learn Computer Science</h3>
+
+                    <p>Understand. Practise. Improve.</p>
+
+                    <div class="visual-progress">
+                        <span></span>
+                    </div>
+
+                    <small>Knowledge starts here.</small>
+
+                </div>
+
+            </div>
+
+            <div class="floating-symbol symbol-one">01</div>
+            <div class="floating-symbol symbol-two">PY</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESOURCE SECTION -->
+    <main>
+
+        <section class="resources-section" id="resources">
+
+            <div class="section-heading">
+
+                <span class="section-label">
+                    YOUR LEARNING MATERIALS
+                </span>
+
+                <h2>Explore Study Resources</h2>
+
+                <p>
+                    Select a resource and continue your learning journey.
+                </p>
+
+            </div>
+
+
+            <div class="resource-grid">
+
+
+                <!-- STUDY NOTES -->
+                <article class="resource-card">
+
+                    <div class="card-top">
+                        <div class="resource-icon notes-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5 3.5h10l4 4V20H5z"/>
+                                <path d="M15 3.5V8h4"/>
+                                <path d="M8 12h8M8 15.5h8M8 19h5"/>
+                            </svg>
+                        </div>
+
+                        <span class="resource-number">01</span>
+                    </div>
+
+                    <span class="resource-category">LEARNING</span>
+
+                    <h3>Study Notes</h3>
+
+                    <p>
+                        Learn every chapter through simple explanations,
+                        important points and easy-to-understand notes.
+                    </p>
+
+                    <div class="card-divider"></div>
+
+                    <a href="study-notes.html" class="resource-link">
+                        Explore Notes
+                        <span>→</span>
+                    </a>
+
+                </article>
+
+
+                <!-- QUESTION BANK -->
+                <article class="resource-card">
+
+                    <div class="card-top">
+                        <div class="resource-icon question-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M6 3h12a2 2 0 0 1 2 2v15H4V5a2 2 0 0 1 2-2z"/>
+                                <path d="M8 8h8M8 12h8M8 16h5"/>
+                                <path d="M8 3v2"/>
+                            </svg>
+                        </div>
+
+                        <span class="resource-number">02</span>
+                    </div>
+
+                    <span class="resource-category">EXAM PREPARATION</span>
+
+                    <h3>Question Bank</h3>
+
+                    <p>
+                        Practise important questions and strengthen
+                        your preparation for examinations.
+                    </p>
+
+                    <div class="card-divider"></div>
+
+                    <a href="materials/1st-puc/question-bank.pdf"
+                       target="_blank"
+                       rel="noopener"
+                       class="resource-link">
+
+                        View Question Bank
+                        <span>→</span>
+
+                    </a>
+
+                </article>
+
+
+                <!-- PYTHON LAB MANUAL -->
+                <article class="resource-card">
+
+                    <div class="card-top">
+                        <div class="resource-icon python-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 3H8a3 3 0 0 0-3 3v4h7a2 2 0 0 1 2 2"/>
+                                <path d="M12 21h4a3 3 0 0 0 3-3v-4h-7a2 2 0 0 1-2-2"/>
+                                <path d="M8 7h.01M16 17h.01"/>
+                                <path d="M5 10H3v4a3 3 0 0 0 3 3h3"/>
+                                <path d="M19 14h2v-4a3 3 0 0 0-3-3h-3"/>
+                            </svg>
+                        </div>
+
+                        <span class="resource-number">03</span>
+                    </div>
+
+                    <span class="resource-category">PRACTICAL LEARNING</span>
+
+                    <h3>Python Lab Manual</h3>
+
+                    <p>
+                        Practise Python programs with sample outputs,
+                        explanations and viva questions.
+                    </p>
+
+                    <div class="card-divider"></div>
+
+                    <a href="materials/1st-puc/lab-manual.pdf"
+                       target="_blank"
+                       rel="noopener"
+                       class="resource-link">
+
+                        View Lab Manual
+                        <span>→</span>
+
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOTTOM INFORMATION -->
+        <section class="learning-banner">
+
+            <div class="learning-banner-icon">&lt;/&gt;</div>
+
+            <div class="learning-banner-content">
+
+                <h2>Learn at Your Own Pace.</h2>
+
+                <p>
+                    Build your Computer Science knowledge
+                    one concept at a time.
+                </p>
+
+            </div>
+
+            <a href="study-notes.html" class="learning-banner-button">
+                Start Learning →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="footer-logo">
+                    HemaCode <span>&lt;/&gt;</span>
+                </a>
+
+                <p>Computer Science Learning</p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="index.html">Home</a>
+                <a href="1st-puc.html">Study Materials</a>
+                <a href="index.html#about">About</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span> HemaCode.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

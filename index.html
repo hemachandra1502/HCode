@@ -1,0 +1,433 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="HCode provides organised Computer Science notes, programming lab materials and question papers for PU students.">
+    <meta name="theme-color" content="#101d36">
+
+    <title>HCode | Computer Science Learning</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="container nav-wrap">
+
+        <a href="index.html" class="brand" aria-label="HCode Home">
+            <span class="brand-symbol">
+                <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HC logo">
+                    <defs>
+                        <linearGradient id="hcGradientHome" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#2868E8"/>
+                            <stop offset="100%" stop-color="#48C2E9"/>
+                        </linearGradient>
+                    </defs>
+                    <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#hcGradientHome)"/>
+                    <path d="M16 19 V45 M16 32 H30 M30 19 V45"
+                          fill="none" stroke="#FFFFFF" stroke-width="5"
+                          stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M49 22 C45 18 37 18 34 24 C31 30 31 35 34 41 C37 47 45 46 49 42"
+                          fill="none" stroke="#FFFFFF" stroke-width="5"
+                          stroke-linecap="round"/>
+                </svg>
+            </span>
+            <span class="brand-name">
+                <span class="brand-highlight">HC</span>ode
+                <small>COMPUTER SCIENCE LEARNING</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                type="button" aria-label="Open navigation"
+                aria-expanded="false" aria-controls="mainNav">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+            <a href="index.html" class="active">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#features">Resources</a>
+            <a href="#about">About</a>
+            <a href="1st-puc.html" class="nav-cta">Explore 1st PUC <span>→</span></a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+        <div class="container hero-layout">
+
+            <div class="hero-copy">
+                <span class="eyebrow">
+                    <span class="status-dot"></span>
+                    A SIMPLE WAY TO LEARN COMPUTER SCIENCE
+                </span>
+
+                <h1>
+                    Learn Computer Science.
+                    <span class="gradient-text">The smarter way.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Welcome to HCode — a student-friendly learning platform
+                    where you can access chapter-wise notes, programming
+                    lab materials and question papers in one place.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="1st-puc.html" class="btn btn-primary">
+                        Explore Study Materials <span>→</span>
+                    </a>
+
+                    <a href="#courses" class="btn btn-secondary">
+                        Explore Courses
+                    </a>
+                </div>
+
+                <div class="hero-trust">
+                    <span class="trust-icon">HC</span>
+                    <p>
+                        Organised learning resources
+                        <br>
+                        <strong>Learn. Practise. Excel.</strong>
+                    </p>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-glow"></div>
+
+                <div class="code-window">
+                    <div class="window-top">
+                        <div class="window-dots">
+                            <i></i><i></i><i></i>
+                        </div>
+                        <span>HCode / learn.py</span>
+                        <span class="window-language">PYTHON</span>
+                    </div>
+
+                    <div class="code-content">
+                        <div><span class="line-no">01</span><span class="code-purple">def</span> <span class="code-blue">learn_computer_science</span>():</div>
+                        <div><span class="line-no">02</span>&nbsp;&nbsp;&nbsp;&nbsp;learn = <span class="code-green">"Understand"</span></div>
+                        <div><span class="line-no">03</span>&nbsp;&nbsp;&nbsp;&nbsp;practise = <span class="code-green">"Improve"</span></div>
+                        <div><span class="line-no">04</span>&nbsp;&nbsp;&nbsp;&nbsp;excel = <span class="code-green">"Achieve"</span></div>
+                        <div class="code-space"></div>
+                        <div><span class="line-no">05</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-purple">return</span> learn, practise, excel</div>
+                        <div class="code-space"></div>
+                        <div><span class="line-no">06</span><span class="code-comment"># Your learning journey starts here.</span></div>
+                    </div>
+
+                    <div class="code-window-footer">
+                        <span><i class="status-dot"></i> Ready to learn</span>
+                        <span>HCode Learning</span>
+                    </div>
+                </div>
+
+                <div class="floating-card floating-card-top">
+                    <span class="floating-icon">PDF</span>
+                    <div>
+                        <strong>Chapter-wise Notes</strong>
+                        <small>Preview and download</small>
+                    </div>
+                </div>
+
+                <div class="floating-card floating-card-bottom">
+                    <span class="floating-icon floating-icon-cyan">CS</span>
+                    <div>
+                        <strong>Computer Science</strong>
+                        <small>Learn at your own pace</small>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- QUICK INFORMATION -->
+    <section class="stats-strip">
+        <div class="container stats-grid">
+            <div>
+                <strong>11</strong>
+                <span>Chapter Sections</span>
+            </div>
+            <div>
+                <strong>PDF</strong>
+                <span>Study Materials</span>
+            </div>
+            <div>
+                <strong>Lab</strong>
+                <span>Programming Practice</span>
+            </div>
+            <div>
+                <strong>Free</strong>
+                <span>Student Resources</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- COURSES -->
+    <section class="section-padding courses-section" id="courses">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">EXPLORE LEARNING MATERIALS</span>
+                <h2>Choose your <span class="gradient-text">class.</span></h2>
+                <p>
+                    Access organised Computer Science learning materials
+                    prepared to support your academic journey.
+                </p>
+            </div>
+
+            <div class="course-grid">
+
+                <article class="course-card course-card-primary">
+                    <div class="course-card-top">
+                        <span class="course-label available-label">
+                            <span class="status-dot"></span> AVAILABLE NOW
+                        </span>
+                        <span class="course-symbol">01</span>
+                    </div>
+
+                    <div class="course-icon">1P</div>
+
+                    <h3>1st PUC Computer Science</h3>
+
+                    <p>
+                        Access chapter-wise notes, Python programming
+                        lab materials, question banks and model papers.
+                    </p>
+
+                    <div class="course-tags">
+                        <span>Chapter Notes</span>
+                        <span>Lab Manual</span>
+                        <span>Question Papers</span>
+                    </div>
+
+                    <a href="1st-puc.html" class="card-link">
+                        Explore 1st PUC <span>→</span>
+                    </a>
+                </article>
+
+                <article class="course-card course-card-coming">
+                    <div class="course-card-top">
+                        <span class="course-label coming-label">
+                            COMING SOON
+                        </span>
+                        <span class="course-symbol">02</span>
+                    </div>
+
+                    <div class="course-icon course-icon-purple">2P</div>
+
+                    <h3>2nd PUC Computer Science</h3>
+
+                    <p>
+                        More Computer Science learning materials are
+                        being prepared. The 2nd PUC section will be
+                        available soon.
+                    </p>
+
+                    <div class="course-tags">
+                        <span>Study Notes</span>
+                        <span>Practical Materials</span>
+                        <span>Exam Preparation</span>
+                    </div>
+
+                    <span class="card-link disabled-link">
+                        Coming Soon <span>✦</span>
+                    </span>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section-padding feature-section" id="features">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">WHAT YOU CAN FIND HERE</span>
+                <h2>Everything organised in <span class="gradient-text">one place.</span></h2>
+                <p>
+                    Find the materials you need without searching
+                    through multiple websites and folders.
+                </p>
+            </div>
+
+            <div class="feature-grid">
+
+                <article class="feature-card">
+                    <div class="feature-icon blue-icon">01</div>
+                    <h3>Chapter-wise Notes</h3>
+                    <p>
+                        Access Computer Science notes organised
+                        chapter by chapter.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon cyan-icon">02</div>
+                    <h3>Lab Materials</h3>
+                    <p>
+                        Refer to Python programming practicals
+                        and lab manuals.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon purple-icon">03</div>
+                    <h3>Question Banks</h3>
+                    <p>
+                        Use question banks for revision
+                        and examination preparation.
+                    </p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon orange-icon">04</div>
+                    <h3>Model Papers</h3>
+                    <p>
+                        Practise with model question papers
+                        and prepare for examinations.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT HCODE -->
+    <section class="section-padding about-section" id="about">
+        <div class="container about-layout">
+
+            <div class="about-mark">
+                <div class="about-mark-inner">
+                    <span>HC</span>
+                    <small>HCODE</small>
+                </div>
+                <div class="about-orbit orbit-a"></div>
+                <div class="about-orbit orbit-b"></div>
+            </div>
+
+            <div class="about-copy">
+                <span class="eyebrow">THE PERSON BEHIND HCODE</span>
+
+                <h2>
+                    Making Computer Science
+                    <span class="gradient-text">easier to explore.</span>
+                </h2>
+
+                <p>
+                    Hello! I'm <strong class="creator-name">Hemachandra</strong>,
+                    a Computer Science and Engineering graduate with
+                    experience in teaching Computer Science.
+                </p>
+
+                <p>
+                    HCode is an educational initiative created to make
+                    Computer Science learning more accessible, organised
+                    and student-friendly. It brings together chapter-wise
+                    notes, programming practicals and examination resources
+                    in one convenient platform.
+                </p>
+
+                <div class="creator-details">
+                    <div class="creator-detail">
+                        <span class="creator-detail-icon">HC</span>
+                        <div>
+                            <strong>Hemachandra</strong>
+                            <small>Founder & Creator of HCode</small>
+                        </div>
+                    </div>
+
+                    <div class="creator-detail">
+                        <span class="creator-detail-icon">CS</span>
+                        <div>
+                            <strong>Computer Science</strong>
+                            <small>Education & Learning Resources</small>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="1st-puc.html" class="text-link">
+                    Explore HCode <span>→</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="final-cta">
+        <div class="container final-cta-inner">
+            <div>
+                <span class="eyebrow">YOUR LEARNING RESOURCE</span>
+                <h2>Start exploring HCode today.</h2>
+                <p>Find your study materials, practise and prepare with confidence.</p>
+            </div>
+
+            <a href="1st-puc.html" class="btn btn-light">
+                View 1st PUC Materials <span>→</span>
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+
+        <div class="footer-main">
+            <a href="index.html" class="brand brand-footer" aria-label="HCode Home">
+                <span class="brand-symbol">
+                    <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="HC logo">
+                        <defs>
+                            <linearGradient id="hcGradientFooter" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#2868E8"/>
+                                <stop offset="100%" stop-color="#48C2E9"/>
+                            </linearGradient>
+                        </defs>
+                        <rect x="2" y="2" width="60" height="60" rx="17" fill="url(#hcGradientFooter)"/>
+                        <path d="M16 19 V45 M16 32 H30 M30 19 V45"
+                              fill="none" stroke="#FFFFFF" stroke-width="5"
+                              stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M49 22 C45 18 37 18 34 24 C31 30 31 35 34 41 C37 47 45 46 49 42"
+                              fill="none" stroke="#FFFFFF" stroke-width="5"
+                              stroke-linecap="round"/>
+                    </svg>
+                </span>
+                <span class="brand-name">
+                    <span class="brand-highlight">HC</span>ode
+                    <small>COMPUTER SCIENCE LEARNING</small>
+                </span>
+            </a>
+
+            <p>Learn. Practise. Excel.</p>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© <span id="currentYear"></span> HCode. All rights reserved.</span>
+            <a href="1st-puc.html">1st PUC Study Materials</a>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
